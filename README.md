@@ -111,7 +111,6 @@ button:active { transform: scale(0.95); }
     </div>
   </div>
 </div>
-
 <div id="battle-screen" class="screen">
   <canvas id="battle-canvas"></canvas>
   <div class="hud-top">
@@ -133,7 +132,6 @@ button:active { transform: scale(0.95); }
     <button type="button" class="action-btn btn-skill" id="btn-skill">固有スキル</button>
   </div>
 </div>
-
 <div id="gameover-modal" class="modal-overlay">
   <div class="modal-card">
     <h2>GAME OVER</h2>
@@ -141,7 +139,6 @@ button:active { transform: scale(0.95); }
     <button type="button" class="btn-start" id="btn-retry">新しい剣を描く</button>
   </div>
 </div>
-
 <div id="ending-modal" class="modal-overlay">
   <div class="modal-card ending-card">
     <h2>TRUE ENDING</h2>
@@ -149,13 +146,11 @@ button:active { transform: scale(0.95); }
     <button type="button" class="btn-start" id="btn-continue-endless">タイトルへ戻る</button>
   </div>
 </div>
-
 <script>
 window.onload = function() {
-  var STORAGE_KEY = 'draw_sword_save_v5';
+  var STORAGE_KEY = 'draw_sword_save_v6';
   var saveData = {
     maxWave: { great: 0, katana: 0, dual: 0, dagger: 0, wii: 0, pickaxe: 0 },
     awakened: { great: false, katana: false, dual: false, dagger: false, wii: false, pickaxe: false }
   };
-
   try {
